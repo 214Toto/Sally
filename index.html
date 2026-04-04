@@ -1,40 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Video Library | ToToZ Collection</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Viewer</title>
 
-  <style>
-    :root {
-      --primary: #2b7a78;
-      --secondary: #afc4c4;
-      --accent: #3aafa9;
-      --dark: #17252a;
-      --light: #f8f9fa;
-    }
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #1e1e1e;
+            color: white;
+        }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: "Segoe UI", Arial, sans-serif;
-    }
+        header {
+            padding: 10px;
+            text-align: center;
+            background-color: #121212;
+            font-size: 18px;
+        }
 
-    body {
-      background-color: var(--light);
-      color: var(--dark);
-    }
+        iframe {
+            width: 100%;
+            height: 95vh;
+            border: none;
+        }
+    </style>
+</head>
+<body>
 
-    header {
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      color: white;
-      padding: 20px;
-      text-align: center;
-    }
+<header>
+    Viewing: try.pdf
+</header>
 
-    header h1 {
-      font-size: 1.6rem;
+<iframe src="try.pdf"></iframe>
+
+</body>
+</html>      font-size: 1.6rem;
       margin-bottom: 5px;
     }
 
@@ -114,7 +116,7 @@
 
 <body>
    <div>
-     <embed src="try.pdf" type="" >
+     <embed src="try.pdf" type="application/pdf" width="100%" height="100%">
    </div>
 
   <footer>
